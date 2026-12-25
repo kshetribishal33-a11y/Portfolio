@@ -1,0 +1,872 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Personal portfolio website of [YOUR NAME] - Frontend Developer, Web Designer, Creative Developer."
+    />
+    <title>Bishal's | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Background decorative elements -->
+    <div class="bg-blobs" aria-hidden="true">
+      <span class="blob blob-1"></span>
+      <span class="blob blob-2"></span>
+      <span class="blob blob-3"></span>
+      <span class="blob blob-4"></span>
+    </div>
+    <div class="particles" aria-hidden="true" id="particles"></div>
+
+    <!-- Navbar -->
+    <header class="navbar" id="navbar">
+      <div class="nav-container">
+        <a href="#home" class="logo" aria-label="Go to home">
+          <img src="assets/logo.png" alt="Bishal logo" class="logo-img" onerror="this.style.display='none'" />
+        </a>
+        <nav class="nav-menu" id="nav-menu" aria-label="Primary navigation">
+          <ul class="nav-list">
+            <li class="nav-item">
+              <a href="#home" class="nav-link active">Home</a>
+            </li>
+            <li class="nav-item">
+              <a href="#about" class="nav-link">About</a>
+            </li>
+            <li class="nav-item">
+              <a href="#skills" class="nav-link">Skills</a>
+            </li>
+            <li class="nav-item">
+              <a href="#projects" class="nav-link">Projects</a>
+            </li>
+            <li class="nav-item">
+              <a href="#contact" class="nav-link">Contact</a>
+            </li>
+          </ul>
+        </nav>
+        <div class="nav-actions">
+          <button
+            class="theme-toggle"
+            id="theme-toggle"
+            aria-label="Toggle dark and light theme"
+            aria-pressed="false"
+          >
+            <span class="theme-icon theme-icon-sun" aria-hidden="true"
+              ><i class="fa-solid fa-sun"></i
+            ></span>
+            <span class="theme-icon theme-icon-moon" aria-hidden="true"
+              ><i class="fa-solid fa-moon"></i
+            ></span>
+          </button>
+          <button
+            class="hamburger"
+            id="hamburger"
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="nav-menu"
+          >
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero section" id="home">
+        <div class="container hero-container">
+          <div class="hero-content">
+            <p class="hero-greeting reveal-up">Hello, I'm</p>
+            <h1 class="hero-title reveal-up delay-1">
+              <span class="gradient-text">BIshal Khadka Kshetri</span>
+            </h1>
+            <div class="hero-typing reveal-up delay-2" aria-live="polite">
+              <span class="typing-static">I'm a </span>
+              <span class="typing-text" id="typing-text"></span>
+              <span class="typing-cursor" aria-hidden="true">|</span>
+            </div>
+            <p class="hero-description reveal-up delay-3">
+              I craft beautiful, responsive, and user-focused digital
+              experiences that blend creativity with clean code.
+            </p>
+            <div class="hero-buttons reveal-up delay-4">
+              <a href="#projects" class="btn btn-primary">
+                <span>View Projects</span>
+                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </a>
+              <a
+                href="assets/CV.pdf"
+                class="btn btn-outline"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span>View CV</span>
+                <i class="fa-solid fa-eye" aria-hidden="true"></i>
+              </a>
+            </div>
+            <div class="hero-socials reveal-up delay-4">
+              <a
+                href="https://github.com/kshetribishal33-a11y"
+                class="social-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub profile"
+              >
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/bishal-khadka-kshetri-a27226416/"
+                class="social-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn profile"
+              >
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+              <a
+                href="https://www.facebook.com/bishalkhadka71433"
+                class="social-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Facebook profile"
+              >
+                <i class="fa-brands fa-facebook-f"></i>
+              </a>
+              <a
+                href="https://www.instagram.com/babu_kaley07/?hl=en"
+                class="social-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram profile"
+              >
+                <i class="fa-brands fa-instagram"></i>
+              </a>
+            </div>
+          </div>
+          <div class="hero-image reveal-up delay-2">
+            <div class="profile-ring">
+              <div class="profile-ring-glow" aria-hidden="true"></div>
+              <div class="profile-image-wrapper">
+                <img
+                  src="assets/formal1.jpeg"
+                  alt="Portrait of my pic "
+                  class="profile-image"
+                  width="320"
+                  height="320"
+                />
+              </div>
+              <div class="profile-orbit-dot dot-1" aria-hidden="true"></div>
+              <div class="profile-orbit-dot dot-2" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section class="about section" id="about">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-subtitle reveal-up">Get To Know</p>
+            <h2 class="section-title reveal-up">
+              About <span class="gradient-text">Me</span>
+            </h2>
+            <div class="section-line reveal-up" aria-hidden="true"></div>
+          </div>
+          <div class="about-container">
+            <div class="about-image-side reveal-left">
+              <div class="about-image-card">
+                <div class="about-image-wrapper">
+                  <img
+                    src="assets/dress.jpeg"
+                    alt="[YOUR NAME] working portrait"
+                    class="about-image"
+                    width="400"
+                    height="500"
+                    loading="lazy"
+                  />
+                </div>
+                <div class="about-image-decoration" aria-hidden="true"></div>
+              </div>
+            </div>
+            <div class="about-content reveal-right">
+              <p class="about-tag">Who I Am</p>
+              <h3 class="about-heading">
+                A passionate developer who loves building
+                <span class="gradient-text">beautiful things</span> for the web.
+              </h3>
+              <p class="about-description">
+                I'm a dedicated web developer with a strong eye for design and a
+                passion for creating seamless digital experiences. I enjoy
+                turning complex problems into simple, elegant, and intuitive
+                solutions.
+              </p>
+              <p class="about-description">
+                My journey in web development is driven by curiosity and a
+                constant desire to learn. I focus on writing clean, maintainable
+                code and building interfaces that feel alive and engaging.
+              </p>
+              <div class="about-info-grid">
+                <div class="about-info-item">
+                  <div class="info-icon">
+                    <i class="fa-solid fa-user" aria-hidden="true"></i>
+                  </div>
+                  <div class="info-text">
+                    <span class="info-label">Name</span>
+                    <span class="info-value">Bishal Khadka Kshetri</span>
+                  </div>
+                </div>
+                <div class="about-info-item">
+                  <div class="info-icon">
+                    <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                  </div>
+                  <div class="info-text">
+                    <span class="info-label">Email</span>
+                    <span class="info-value">kshetribishal33@gmail.com</span>
+                  </div>
+                </div>
+                <div class="about-info-item">
+                  <div class="info-icon">
+                    <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                  </div>
+                  <div class="info-text">
+                    <span class="info-label">Location</span>
+                    <span class="info-value">Ghorahi-11, Dang, Nepal</span>
+                  </div>
+                </div>
+                <div class="about-info-item">
+                  <div class="info-icon">
+                    <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+                  </div>
+                  <div class="info-text">
+                    <span class="info-label">Availability</span>
+                    <span class="info-value available"
+                      >Open to opportunities</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <a href="#contact" class="btn btn-primary about-btn">
+                <span>Let's Talk</span>
+                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Skills Section -->
+      <section class="skills section" id="skills">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-subtitle reveal-up">What I Know</p>
+            <h2 class="section-title reveal-up">
+              My <span class="gradient-text">Skills</span>
+            </h2>
+            <div class="section-line reveal-up" aria-hidden="true"></div>
+            <p class="section-description reveal-up">
+              A snapshot of the technologies I work with and the level of
+              confidence I bring to each one.
+            </p>
+          </div>
+          <div class="skills-grid">
+            <div class="skill-card tilt-card reveal-up" data-tilt>
+              <div class="skill-card-inner">
+                <div class="skill-icon-wrap">
+                  <div class="skill-icon">
+                    <i class="fa-brands fa-html5" aria-hidden="true"></i>
+                  </div>
+                </div>
+                <div class="skill-top">
+                  <h3 class="skill-name">HTML</h3>
+                  <span class="skill-percent"
+                    ><span class="counter" data-target="65">0</span>%</span
+                  >
+                </div>
+                <p class="skill-note">Semantic markup & accessible structure</p>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-progress="65">
+                    <span class="skill-progress-glow"></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="skill-card tilt-card reveal-up" data-tilt>
+              <div class="skill-card-inner">
+                <div class="skill-icon-wrap">
+                  <div class="skill-icon">
+                    <i class="fa-brands fa-css3-alt" aria-hidden="true"></i>
+                  </div>
+                </div>
+                <div class="skill-top">
+                  <h3 class="skill-name">CSS</h3>
+                  <span class="skill-percent"
+                    ><span class="counter" data-target="50">0</span>%</span
+                  >
+                </div>
+                <p class="skill-note">
+                  Layouts, animations & responsive design
+                </p>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-progress="50">
+                    <span class="skill-progress-glow"></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="skill-card tilt-card reveal-up" data-tilt>
+              <div class="skill-card-inner">
+                <div class="skill-icon-wrap">
+                  <div class="skill-icon">
+                    <i class="fa-brands fa-js" aria-hidden="true"></i>
+                  </div>
+                </div>
+                <div class="skill-top">
+                  <h3 class="skill-name">JavaScript</h3>
+                  <span class="skill-percent"
+                    ><span class="counter" data-target="25">0</span>%</span
+                  >
+                </div>
+                <p class="skill-note">Interactive UI & dynamic behavior</p>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-progress="25">
+                    <span class="skill-progress-glow"></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="skill-card tilt-card reveal-up" data-tilt>
+              <div class="skill-card-inner">
+                <div class="skill-icon-wrap">
+                  <div class="skill-icon">
+                    <i class="fa-brands fa-php" aria-hidden="true"></i>
+                  </div>
+                </div>
+                <div class="skill-top">
+                  <h3 class="skill-name">PHP</h3>
+                  <span class="skill-percent"
+                    ><span class="counter" data-target="10">0</span>%</span
+                  >
+                </div>
+                <p class="skill-note">Server-side basics & form handling</p>
+                <div class="skill-bar">
+                  <div class="skill-progress" data-progress="10">
+                    <span class="skill-progress-glow"></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skills-extra reveal-up">
+            <div class="extra-chip">
+              <i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i
+              ><span>Responsive Design</span>
+            </div>
+            <div class="extra-chip">
+              <i class="fa-solid fa-file-word" aria-hidden="true"></i
+              ><span>MS Office Operation</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section class="projects section" id="projects">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-subtitle reveal-up">My Work</p>
+            <h2 class="section-title reveal-up">
+              Featured <span class="gradient-text">Projects</span>
+            </h2>
+            <div class="section-line reveal-up" aria-hidden="true"></div>
+            <p class="section-description reveal-up">
+              A selection of projects that showcase my skills in design,
+              development, and problem-solving.
+            </p>
+          </div>
+          <div class="projects-grid">
+            <article class="project-card reveal-up" data-delay="0">
+              <div class="project-image-wrap">
+                <img
+                  src="assets/stuent-dashboard.png"
+                  alt="Analytics dashboard project preview"
+                  class="project-image"
+                  loading="lazy"
+                />
+                <div class="project-overlay">
+                  <div class="project-overlay-content">
+                    <p class="project-overlay-label">Web App</p>
+                    <div class="project-links">
+                      <a
+                        href="https://kshetribishal33-a11y.github.io/Student-Dashboard/"
+                        class="project-btn"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="Live demo for Analytics Dashboard"
+                      >
+                        <i
+                          class="fa-solid fa-arrow-up-right-from-square"
+                          aria-hidden="true"
+                        ></i>
+                        <span>Live Demo</span>
+                      </a>
+                      <a
+                        href="https://github.com/kshetribishal33-a11y/Student-Dashboard"
+                        class="project-btn project-btn-outline"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="GitHub repository for Analytics Dashboard"
+                      >
+                        <i class="fa-brands fa-github" aria-hidden="true"></i>
+                        <span>GitHub</span>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="project-info">
+                <div class="project-meta">
+                  <span class="project-category">Dashboard</span>
+                  <span class="project-year">2026</span>
+                </div>
+                <h3 class="project-title">Student-Dashboard</h3>
+                <p class="project-description">
+                  A clean and structured dashboard that store students academic information.
+                </p>
+                <div class="project-tags">
+                  <span>HTML</span><span>CSS</span><span>JS</span>
+                </div>
+              </div>
+            </article>
+
+            
+
+            <article class="project-card reveal-up" data-delay="1">
+              <div class="project-image-wrap">
+                <img
+                  src="assets/Todo.png"
+                  alt="Creative agency landing page preview"
+                  class="project-image"
+                  loading="lazy"
+                />
+                <div class="project-overlay">
+                  <div class="project-overlay-content">
+                    <p class="project-overlay-label">Mini-Project</p>
+                    <div class="project-links">
+                      <a
+                        href="https://kshetribishal33-a11y.github.io/Todo-List/"
+                        class="project-btn"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="Live demo for Creative Agency"
+                      >
+                        <i
+                          class="fa-solid fa-arrow-up-right-from-square"
+                          aria-hidden="true"
+                        ></i>
+                        <span>Live Demo</span>
+                      </a>
+                      <a
+                        href="https://github.com/kshetribishal33-a11y/Todo-List"
+                        class="project-btn project-btn-outline"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="GitHub repository for Creative Agency"
+                      >
+                        <i class="fa-brands fa-github" aria-hidden="true"></i>
+                        <span>GitHub</span>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="project-info">
+                <div class="project-meta">
+                  <span class="project-category">Page</span>
+                  <span class="project-year">2026</span>
+                </div>
+                <h3 class="project-title">ToDo List</h3>
+                <p class="project-description">
+                 A simple Todo-List that hold the action with times.
+                </p>
+                <div class="project-tags">
+                  <span>HTML</span><span>CSS</span><span>JS</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <!-- Contact Section -->
+            <!-- Contact Section -->
+      <section class="contact section" id="contact">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-subtitle reveal-up">Get In Touch</p>
+            <h2 class="section-title reveal-up">
+              Contact <span class="gradient-text">Me</span>
+            </h2>
+            <div class="section-line reveal-up" aria-hidden="true"></div>
+            <p class="section-description reveal-up">
+              Have a project in mind or just want to say hello? Let's build
+              something great together.
+            </p>
+          </div>
+
+          <div class="contact-container">
+            <!-- LEFT COLUMN -->
+            <div class="contact-info reveal-left">
+              <p class="contact-intro-tag">Let's connect</p>
+              <h3 class="contact-heading">
+                Let's turn your ideas into
+                <span class="gradient-text">reality</span>
+              </h3>
+              <p class="contact-text">
+                I'm always open to discussing new projects, creative ideas, or
+                opportunities to be part of your vision. Feel free to reach out
+                through the form or any of the channels below.
+              </p>
+              <div class="contact-cards">
+                <div class="contact-card">
+                  <div class="contact-card-icon">
+                    <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                  </div>
+                  <div class="contact-card-body">
+                    <h4>Email</h4>
+                    <p>kshetribishal33@gmail.com</p>
+                    <a
+                      href="mailto:kshetribishal33@gmail.com"
+                      class="contact-card-link"
+                      >Send a message
+                      <i class="fa-solid fa-arrow-right" aria-hidden="true"></i
+                    ></a>
+                  </div>
+                </div>
+                <div class="contact-card">
+                  <div class="contact-card-icon">
+                    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                  </div>
+                  <div class="contact-card-body">
+                    <h4>WhatsApp</h4>
+                    <p>+977 9762472585</p>
+                    <a
+                     
+                      href="https://wa.me/9779762472585?text=Hello%20Bishal%2C%20I%20visited%20your%20portfolio."
+                      class="contact-card-link"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      >Chat now
+                      <i class="fa-solid fa-arrow-right" aria-hidden="true"></i
+                    ></a>
+                  </div>
+                </div>
+                <div class="contact-card">
+                  <div class="contact-card-icon">
+                    <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                  </div>
+                  <div class="contact-card-body">
+                    <h4>Location</h4>
+                    <p>Ghorahi-11, Dang, Nepal</p>
+                    <span class="contact-card-link muted"
+                      >Available worldwide</span
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- RIGHT COLUMN: FORM -->
+            <div class="contact-form-wrap reveal-right">
+              <form class="contact-form" id="contact-form" novalidate>
+
+                <div class="form-group">
+                  <label for="name" class="form-label">Your Name</label>
+                  <div class="input-wrap">
+                    <span class="input-icon"
+                      ><i class="fa-solid fa-user" aria-hidden="true"></i
+                    ></span>
+                    <input
+                      type="text"
+                      id="name"
+                      name="from_name"
+                      class="form-input"
+                      placeholder="John Doe"
+                      autocomplete="name"
+                      required
+                      aria-required="true"
+                      aria-describedby="name-error"
+                    />
+                  </div>
+                  <p
+                    class="form-error"
+                    id="name-error"
+                    role="status"
+                    aria-live="polite"
+                  ></p>
+                </div>
+                <div class="form-group">
+                  <label for="email" class="form-label">Your Email</label>
+                  <div class="input-wrap">
+                    <span class="input-icon"
+                      ><i class="fa-solid fa-envelope" aria-hidden="true"></i
+                    ></span>
+                    <input
+                      type="email"
+                      id="email"
+                      name="from_email"
+                      class="form-input"
+                      placeholder="john@example.com"
+                      autocomplete="email"
+                      required
+                      aria-required="true"
+                      aria-describedby="email-error"
+                    />
+                  </div>
+                  <p
+                    class="form-error"
+                    id="email-error"
+                    role="status"
+                    aria-live="polite"
+                  ></p>
+                </div>
+                <div class="form-group">
+                  <label for="subject" class="form-label">Subject</label>
+                  <div class="input-wrap">
+                    <span class="input-icon"
+                      ><i class="fa-solid fa-pen" aria-hidden="true"></i
+                    ></span>
+                    <input
+                      type="text"
+                      id="subject"
+                      name="subject"
+                      class="form-input"
+                      placeholder="Project inquiry"
+                      autocomplete="off"
+                      required
+                      aria-required="true"
+                      aria-describedby="subject-error"
+                    />
+                  </div>
+                  <p
+                    class="form-error"
+                    id="subject-error"
+                    role="status"
+                    aria-live="polite"
+                  ></p>
+                </div>
+                <div class="form-group">
+                  <label for="message" class="form-label">Your Message</label>
+                  <div class="input-wrap input-wrap-textarea">
+                    <span class="input-icon textarea-icon"
+                      ><i class="fa-solid fa-message" aria-hidden="true"></i
+                    ></span>
+                    <textarea
+                      id="message"
+                      name="message"
+                      class="form-input form-textarea"
+                      placeholder="Tell me about your project..."
+                      rows="4"
+                      required
+                      aria-required="true"
+                      aria-describedby="message-error"
+                    ></textarea>
+                  </div>
+                  <p
+                    class="form-error"
+                    id="message-error"
+                    role="status"
+                    aria-live="polite"
+                  ></p>
+                </div>
+                <button
+                  type="submit"
+                  class="btn btn-primary btn-submit"
+                  id="submit-btn"
+                >
+                  <span class="btn-text">Send Message</span>
+                  <span class="btn-icon"
+                    ><i class="fa-solid fa-paper-plane" aria-hidden="true"></i
+                  ></span>
+                  <span class="btn-loader" aria-hidden="true"
+                    ><span class="spinner"></span
+                  ></span>
+                </button>
+                <div
+                  class="form-status"
+                  id="form-status"
+                  role="status"
+                  aria-live="polite"
+                >
+                  <div class="success-check" aria-hidden="true">
+                    <svg class="checkmark" viewBox="0 0 52 52">
+                      <circle
+                        class="checkmark-circle"
+                        cx="26"
+                        cy="26"
+                        r="25"
+                        fill="none"
+                      />
+                      <path
+                        class="checkmark-check"
+                        fill="none"
+                        d="M14 27l7 7 16-16"
+                      />
+                    </svg>
+                  </div>
+                  <p class="form-status-text" id="form-status-text"></p>
+                </div>
+
+   
+              </form>
+            </div>
+          </div>
+
+          <!-- FOLLOW ME: grid ko bahira, tala ma -->
+          <div class="contact-socials">
+            <p class="contact-socials-label">Follow me</p>
+            <div class="contact-social-links">
+              <a
+                href="https://github.com/kshetribishal33-a11y"
+                class="contact-social"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub"
+              >
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/bishal-khadka-kshetri-a27226416/"
+                class="contact-social"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn"
+              >
+                <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+              </a>
+              <a
+                href="https://www.facebook.com/bishalkhadka71433"
+                class="contact-social"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Facebook"
+              >
+                <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+              </a>
+              <a
+                href="https://www.instagram.com/babu_kaley07/?hl=en"
+                class="contact-social"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram"
+              >
+                <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-container">
+        <div class="footer-brand">
+          <a href="#home" class="logo footer-logo" aria-label="Go to home">
+            <img src="assets/logo.png" alt="Bishal logo" class="logo-img" onerror="this.style.display='none'" />
+          </a>
+          <p class="footer-tagline">Designing & building with passion.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-socials">
+          <a
+            href="ttps://github.com/kshetribishal33-a11y"
+            class="footer-social"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub"
+            ><i class="fa-brands fa-github" aria-hidden="true"></i
+          ></a>
+          <a
+            href="https://www.linkedin.com/in/bishal-khadka-kshetri-a27226416/"
+            class="footer-social"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LinkedIn"
+            ><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i
+          ></a>
+          <a
+            href="https://www.facebook.com/bishalkhadka71433"
+            class="footer-social"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Facebook"
+            ><i class="fa-brands fa-facebook-f" aria-hidden="true"></i
+          ></a>
+          <a
+            href="https://www.instagram.com/babu_kaley07/?hl=en"
+            class="footer-social"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram"
+            ><i class="fa-brands fa-instagram" aria-hidden="true"></i
+          ></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="container footer-bottom-inner">
+          <p class="copyright">
+            &copy; <span id="current-year"></span> Bishal. All rights
+            reserved.
+          </p>
+          <p class="footer-credit">
+            Made with <span class="heart" aria-label="love">&hearts;</span> and
+            clean code.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a
+      href="https://wa.me/9779762472585?text=Hello%20Bishal%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20connect."
+      class="whatsapp-float"
+      id="whatsapp-float"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Chat with me on WhatsApp"
+    >
+      <span class="whatsapp-tooltip">Chat with me</span>
+      <span class="whatsapp-icon"
+        ><i class="fa-brands fa-whatsapp" aria-hidden="true"></i
+      ></span>
+      <span class="whatsapp-pulse" aria-hidden="true"></span>
+    </a>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+      <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+    </button>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+    <script src="script.js"></script>
+  </body>
+</html>
